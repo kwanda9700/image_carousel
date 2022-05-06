@@ -2,3 +2,7 @@ ul {
   justify-content: center;
   display: flex;
 }
+
+.btn-group button {
+  float: left;
+}
